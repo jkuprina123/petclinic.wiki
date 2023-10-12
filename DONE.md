@@ -15,3 +15,6 @@ Docker version 24.0.6, build ed223bc
 ubuntu@ip-172-31-64-72:~$ sudo docker ps
 CONTAINER ID   IMAGE     COMMAND   CREATED   STATUS    PORTS     NAMES
 ```
+## _Petclinic_ uzstādīšana
+Uzdevuma ietvaros izveidots:
+- [ ] http://54.212.31.20:8080/
