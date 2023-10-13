@@ -1,5 +1,8 @@
 ## _Infrastrukturas_ izveidošana
-- [ ] Izveidots AWS serveris
+- [X] Izmantojot Terraform izveidot EC2 infrastruktūru, ar ssh piekļuvēm. Publisko un privāto tīklu.
+[Terraform](https://github.com/jkuprina123/petclinic/tree/main/Terraforms)
+- [X] Izveidot Terraform mapes struktūru (piem., "modules", "environments").
+[Terraform](https://github.com/jkuprina123/petclinic/tree/main/Terraforms)
 - [ ] 
 - [ ] Izmantojot **https://app.diagrams.net/** aprakstīt infrastruktūru. Bildes izvietot projekta Wiki.
 - [ ] ![book!](https://img.freepik.com/free-photo/book-composition-with-open-book_23-2147690555.jpg?w=2000)
