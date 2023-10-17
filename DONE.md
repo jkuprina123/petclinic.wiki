@@ -65,7 +65,7 @@ izlabotas versijas:
 - FROM eclipse-temurin:17-jdk-alpine
 - ENV PETCLINIC_VERSION=5.3.22
 
-``` Dockerfile
+```Bash
 RUN apk update && \
     apk add tar \
             wget
