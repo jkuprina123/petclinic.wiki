@@ -43,14 +43,16 @@ git push
 
 ## _Docker_ uzstādīšana
 Uzdevuma ietvaros izveidots:
-- [ ] Installed using `apt`: https://docs.docker.com/engine/install/ubuntu/#install-using-the-repository
-- [ ] Outputs:
+- [X] Installed using `apt`: https://docs.docker.com/engine/install/ubuntu/#install-using-the-repository
+- [X] Outputs:
 ```
 ubuntu@ip-172-31-64-72:~$ docker -v
 Docker version 24.0.6, build ed223bc
 ubuntu@ip-172-31-64-72:~$ sudo docker ps
 CONTAINER ID   IMAGE     COMMAND   CREATED   STATUS    PORTS     NAMES
 ```
+- [X] Automatizēt uzstādīšanu izmantojot Github Actions. Lai vDocker** varetu tikt uzstādīts uz jebkura cita Jūsu EC2 servera.
+
 ## _Petclinic_ uzstādīšana
 Uzdevuma ietvaros izveidots:
 - [ ] http://54.212.31.20:8080/
