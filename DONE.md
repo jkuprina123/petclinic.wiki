@@ -56,6 +56,32 @@ CONTAINER ID   IMAGE     COMMAND   CREATED   STATUS    PORTS     NAMES
 
 ## _Petclinic_ uzstādīšana
 Uzdevuma ietvaros izveidots:
+- [X] EC2 serveri pārvietojies uz home directory un izveidot Dockerfile.
+- [X] Faila izvietot zemāk esošo kodu kuru papildināt ar:
+- Image ar jdk 19 uz alpine 3.16 bazes.
+-  Petclinic versions 5.3.22**
+
+izlabotas versijas:
+-FROM eclipse-temurin:17-jdk-alpine
+-ENV PETCLINIC_VERSION=5.3.22
+
+
+  ```Dockerfile
+RUN apk update && \
+    apk add tar \
+            wget
+RUN wget -O petclinic.tar.gz "https://github.com/spring-petclinic/spring-framework-petclinic/archive/refs/tags/v${PETCL>    && tar -xzf petclinic.tar.gz \
+&& rm -f petclinic.tar.gz
+RUN apk del tar \
+            wget
+
+ 
+
+EXPOSE 8080
+WORKDIR spring-framework-petclinic-${PETCLINIC_VERSION}
+ENTRYPOINT ["./mvnw", "jetty:run-war"]
+  ```
+
 [X]
 
 ![image](https://github.com/jkuprina123/petclinic/assets/141766171/59a4b301-4c13-4bb4-b799-8d0189f813ac)
