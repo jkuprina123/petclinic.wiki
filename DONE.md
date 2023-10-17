@@ -16,6 +16,7 @@
 
 - [X] Izmantojot GitHub Actions izveidot S3.
 
+
 [GitHub Actions file](https://github.com/jkuprina123/petclinic/actions/workflows/workflow.yml)
 
 - [X] Veikt S3 bucket politikas konfigurēšanu, lai nodrošinātu piekļuves kontroli.
@@ -59,3 +60,6 @@ Uzdevuma ietvaros izveidots:
 
 ![image](https://github.com/jkuprina123/petclinic/assets/141766171/59a4b301-4c13-4bb4-b799-8d0189f813ac)
 ![image](https://github.com/jkuprina123/petclinic/assets/141766171/9bad2cc3-baca-4ee1-ba4d-247ba6ea2d37)
+
+## image kopešana
+![image](https://github.com/jkuprina123/petclinic/assets/141766171/70ea83f1-b88d-4d5b-9780-fc7c3cbd7b7d)
