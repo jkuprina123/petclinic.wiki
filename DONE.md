@@ -79,19 +79,29 @@ WORKDIR spring-framework-petclinic-${PETCLINIC_VERSION}
 ENTRYPOINT ["./mvnw", "jetty:run-war"]
 ```
 - [X] Uzbūvēt Docker image – petclinic<gorup_name> ar tag 1.0.0;
+Build: docker build -t petclinic22:1.0.0 .
+
 - [X] Esošajā image registry novilkt spring-framework-petclinic no oficiala springcommunity hub.
+Official: docker pull springcommunity/spring-framework-petclinic
+
 - [X] Izmantojot tikko uzbūvēto image, un paņemto no repozitorija palaist Petclinic konteineru aplikāciju. 
 Sekot līdz aplikācijas uzstādīšanas var ar `docker log` komandu:
+ ```
+docker run -p 8080:8080 petclinic22:1.0.0
+docker run -p 80:8080 springcommunity/spring-framework-petclinic
+ ```
 - [X] Piekļūsti abam aplikācijam izmantojot instances publisko IP adresi 
 ![image](https://github.com/jkuprina123/petclinic/assets/141766171/59a4b301-4c13-4bb4-b799-8d0189f813ac)
 ![image](https://github.com/jkuprina123/petclinic/assets/141766171/9bad2cc3-baca-4ee1-ba4d-247ba6ea2d37)
 - [X]  Ievieto ekrānuzņēmumu ar Petclinic un IP wiki zem sadaļas DONE.
--	[] Automatizēt uzstādīšanas procesu ar GitHub actions.
+- [] Automatizēt uzstādīšanas procesu ar GitHub actions.
 
 ## image kopešana
 - [X] Pirms nosūtīšanas uz DockerHub, pārliecinieties, ka image ir pareizi marķēts un darbojas, izmantojot docker run.
 - [X] https://hub.docker.com/ konta izveidot jaunu repozitoriju petclinic<gorup_name>  
 - [X] Savā EC2 instancē pārsaukt petclinic<gorup_name>:1.0.0 Docker image uz <groupname>/petclinic:5.3.22.
+Rename: docker image tag petclinic22:1.0.0 vasiliskovs/petclinic:5.3.22
+
 - [X] Nosutit Docker image uz publisko DockerHub
   ```sh
   sudo docker login -u <DockerHubLietotajvards>/
