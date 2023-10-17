@@ -55,4 +55,7 @@ CONTAINER ID   IMAGE     COMMAND   CREATED   STATUS    PORTS     NAMES
 
 ## _Petclinic_ uzstādīšana
 Uzdevuma ietvaros izveidots:
-- [ ] http://54.212.31.20:8080/
+[X]
+
+![image](https://github.com/jkuprina123/petclinic/assets/141766171/59a4b301-4c13-4bb4-b799-8d0189f813ac)
+![image](https://github.com/jkuprina123/petclinic/assets/141766171/9bad2cc3-baca-4ee1-ba4d-247ba6ea2d37)
