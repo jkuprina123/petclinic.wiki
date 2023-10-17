@@ -62,8 +62,8 @@ Uzdevuma ietvaros izveidots:
 -  Petclinic versions 5.3.22**
 
 izlabotas versijas:
--FROM eclipse-temurin:17-jdk-alpine
--ENV PETCLINIC_VERSION=5.3.22
+- FROM eclipse-temurin:17-jdk-alpine
+- ENV PETCLINIC_VERSION=5.3.22
 
 
   ```Dockerfile
