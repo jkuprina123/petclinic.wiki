@@ -114,3 +114,9 @@ docker push vasiliskovs/petclinic:5.3.22
 - [X] Ievieto ekrānuzņēmumu ar https://hub.docker.com/ wiki DONE lapa.
 
 ![image](https://github.com/jkuprina123/petclinic/assets/141766171/70ea83f1-b88d-4d5b-9780-fc7c3cbd7b7d)
+
+
+## _image_ kopēšanā S3
+- [X] Veikt image kopēšanu S3 bucket.   
+
+
