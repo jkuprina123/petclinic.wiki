@@ -94,7 +94,7 @@ docker run -p 80:8080 springcommunity/spring-framework-petclinic
 ![image](https://github.com/jkuprina123/petclinic/assets/141766171/59a4b301-4c13-4bb4-b799-8d0189f813ac)
 ![image](https://github.com/jkuprina123/petclinic/assets/141766171/9bad2cc3-baca-4ee1-ba4d-247ba6ea2d37)
 - [X]  Ievieto ekrānuzņēmumu ar Petclinic un IP wiki zem sadaļas DONE.
-- [] Automatizēt uzstādīšanas procesu ar GitHub actions.
+- [X] Automatizēt uzstādīšanas procesu ar GitHub actions.
 
 ## image kopešana
 - [X] Pirms nosūtīšanas uz DockerHub, pārliecinieties, ka image ir pareizi marķēts un darbojas, izmantojot docker run.
