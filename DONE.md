@@ -123,8 +123,9 @@ docker push vasiliskovs/petclinic:5.3.22
 ## Petclinic uzstādīšana izmantojot pipelines
 
 
-[X]  Build Github runer puse. Pie izmaiņas kādā no koda branch.
-[X]  Image push uz github vai S3repo pēc veiksmīgā build.
+- [X]  Build Github runer puse. Pie izmaiņas kādā no koda branch.
+
+- [X] Image push uz github vai S3repo pēc veiksmīgā build.
 
 [Github Actions](https://github.com/DontForgetApp/dontforgetapp/actions/workflows/build_and_push.yml)
 [Push here (Github)](https://github.com/DissaDis?tab=packages)
